@@ -1,12 +1,12 @@
-- 👋 Hi, I’m @SARVESH8853
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Hi, I'm Sarvesh 👋
+Aspiring developer who enjoys building simple, useful things and learning something new every day.
 
-<!---
-SARVESH8853/SARVESH8853 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+About
+🔭 Interested in web development and problem solving
+🌱 Currently learning DSA
+🤝 Open to collaborating on beginner-friendly open source projects
+
+Skills
+HTML · CSS · JavaScript · Python · Git · GitHub - PowerBI
+
+📫 sarvesh7390@gmail.com · LinkedIn
